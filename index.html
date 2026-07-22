@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Assistant Musical Vocal</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<div class="fog fog-1"></div>
+<div class="fog fog-2"></div>
+<div class="fog fog-3"></div>
+
+
+
+<main class="panel" id="panel">
+
+
+    <div class="mic" id="micButton">
+
+        <div class="mic-ring"></div>
+
+        <svg viewBox="0 0 24 24" fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round">
+
+        <path d="M12 15a3 3 0 0 0 3-3V6a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3z"/>
+
+        <path d="M19 11a7 7 0 0 1-14 0"/>
+
+        <line x1="12" y1="18" x2="12" y2="22"/>
+
+        </svg>
+
+    </div>
+
+
+
+<p class="eyebrow">
+Assistant musical • vocal
+</p>
+
+
+
+<h1 class="titre" id="titre">
+Aucune musique
+</h1>
+
+
+
+<p class="artiste" id="artiste">
+En attente d'une commande
+</p>
+
+
+
+
+<audio id="audioPlayer"></audio>
+
+
+
+
+
+<div class="controls">
+
+
+<button class="ctrl-btn small" id="prevBtn">
+
+<svg viewBox="0 0 24 24" fill="currentColor">
+
+<rect x="5" y="5" width="2.5" height="14"/>
+
+<path d="M17 5v14l-10-7z"/>
+
+</svg>
+
+</button>
+
+
+
+
+
+<button class="ctrl-btn main" id="playBtn">
+
+
+<svg id="playIcon" viewBox="0 0 24 24" fill="currentColor">
+
+<path d="M8 5v14l11-7z"/>
+
+</svg>
+
+
+</button>
+
+
+
+
+
+<button class="ctrl-btn small" id="nextBtn">
+
+<svg viewBox="0 0 24 24" fill="currentColor">
+
+<path d="M7 5v14l10-7z"/>
+
+<rect x="16.5" y="5" width="2.5" height="14"/>
+
+</svg>
+
+
+</button>
+
+
+
+</div>
+
+
+
+
+<p class="listening-label" id="status">
+
+Appuyez sur le micro
+
+</p>
+
+
+
+
+</main>
+
+
+
+
+<script src="app.js"></script>
+
+
+<script src="script.js"></script>
+</body>
+
+</html>
